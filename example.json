@@ -1,0 +1,6287 @@
+[
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "115",
+    "id": "006710"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "378",
+    "id": "014969"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "108D",
+    "id": "013483"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "433",
+    "id": "006616"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "272",
+    "id": "011750"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "312",
+    "id": "013954"
+  },
+  {
+    "subjectCode": "HIST",
+    "catalogNumber": "369",
+    "id": "012944"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "301",
+    "id": "009345"
+  },
+  {
+    "subjectCode": "SFM",
+    "catalogNumber": "499",
+    "id": "016385"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "390",
+    "id": "011996"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "204",
+    "id": "011681"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "499A",
+    "id": "008105"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "399R",
+    "id": "009900"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "498",
+    "id": "010021"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "416",
+    "id": "016091"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "246",
+    "id": "011587"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "262",
+    "id": "006715"
+  },
+  {
+    "subjectCode": "HEALTH",
+    "catalogNumber": "105",
+    "id": "015986"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "486",
+    "id": "012281"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "212",
+    "id": "006709"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "263",
+    "id": "003320"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "254",
+    "id": "014129"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "454",
+    "id": "004801"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "471A",
+    "id": "008220"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "391",
+    "id": "009507"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "350",
+    "id": "013526"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "121",
+    "id": "004819"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "330",
+    "id": "004385"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "657",
+    "id": "014298"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "372",
+    "id": "012044"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "240E",
+    "id": "015405"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "477W",
+    "id": "003845"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "486W",
+    "id": "013368"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "12",
+    "id": "015134"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "251R",
+    "id": "006508"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "239",
+    "id": "003665"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "611",
+    "id": "014366"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "349",
+    "id": "007561"
+  },
+  {
+    "subjectCode": "ENVS",
+    "catalogNumber": "195",
+    "id": "005262"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "444",
+    "id": "011436"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "141",
+    "id": "012467"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "111",
+    "id": "013121"
+  },
+  {
+    "subjectCode": "GEOE",
+    "catalogNumber": "121",
+    "id": "010660"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "302",
+    "id": "013262"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "703",
+    "id": "001958"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "101W",
+    "id": "005543"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "211",
+    "id": "003952"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "120W",
+    "id": "004881"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "207",
+    "id": "007889"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "480",
+    "id": "016154"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "425",
+    "id": "014849"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "361",
+    "id": "008968"
+  },
+  {
+    "subjectCode": "COMMST",
+    "catalogNumber": "193",
+    "id": "015737"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "100",
+    "id": "006944"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "140",
+    "id": "006959"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "270",
+    "id": "007018"
+  },
+  {
+    "subjectCode": "TPM",
+    "catalogNumber": "1X000",
+    "id": "009349"
+  },
+  {
+    "subjectCode": "ARBUS",
+    "catalogNumber": "200",
+    "id": "014241"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "140",
+    "id": "010083"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "640",
+    "id": "012544"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "301",
+    "id": "013261"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "722C",
+    "id": "014578"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "736C",
+    "id": "014619"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "366",
+    "id": "005169"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "900",
+    "id": "015988"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "120L",
+    "id": "004037"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "309",
+    "id": "004767"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "226",
+    "id": "016355"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "243",
+    "id": "016386"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "700",
+    "id": "000527"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "765",
+    "id": "012234"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "666",
+    "id": "000614"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "203",
+    "id": "011422"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "245",
+    "id": "015568"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "220",
+    "id": "011453"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "630",
+    "id": "001936"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "140",
+    "id": "013169"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "371",
+    "id": "011723"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "411W",
+    "id": "013535"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "848",
+    "id": "011087"
+  },
+  {
+    "subjectCode": "SWREN",
+    "catalogNumber": "443R",
+    "id": "008924"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "247",
+    "id": "006921"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "548",
+    "id": "006763"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "458",
+    "id": "004863"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "224L",
+    "id": "004058"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "363",
+    "id": "007449"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "411",
+    "id": "005998"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "408",
+    "id": "011525"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "155",
+    "id": "014639"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "223",
+    "id": "013125"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "260B",
+    "id": "016702"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "205",
+    "id": "013260"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "121",
+    "id": "013719"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "326",
+    "id": "007039"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "481",
+    "id": "011169"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "100L",
+    "id": "006544"
+  },
+  {
+    "subjectCode": "HRM",
+    "catalogNumber": "305",
+    "id": "013565"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "261",
+    "id": "007931"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "310",
+    "id": "015588"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "734C",
+    "id": "014613"
+  },
+  {
+    "subjectCode": "FILM",
+    "catalogNumber": "261W",
+    "id": "017180"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "235",
+    "id": "006913"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "264",
+    "id": "004068"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "740",
+    "id": "016961"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "115",
+    "id": "007392"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "510",
+    "id": "015001"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "311",
+    "id": "015589"
+  },
+  {
+    "subjectCode": "PSCI",
+    "catalogNumber": "257",
+    "id": "011978"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "699A",
+    "id": "015968"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "117",
+    "id": "006866"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "599",
+    "id": "006781"
+  },
+  {
+    "subjectCode": "SE",
+    "catalogNumber": "401",
+    "id": "011337"
+  },
+  {
+    "subjectCode": "WKRPT",
+    "catalogNumber": "203",
+    "id": "014337"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "780",
+    "id": "010657"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "399R",
+    "id": "006515"
+  },
+  {
+    "subjectCode": "EMLS",
+    "catalogNumber": "129R",
+    "id": "005061"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "408W",
+    "id": "012853"
+  },
+  {
+    "subjectCode": "OPTOM",
+    "catalogNumber": "468",
+    "id": "007138"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "308",
+    "id": "012246"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "377",
+    "id": "016186"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "760",
+    "id": "001909"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "450R",
+    "id": "013099"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "730",
+    "id": "003183"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "692",
+    "id": "000918"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "111",
+    "id": "011425"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "351",
+    "id": "007311"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "102",
+    "id": "009342"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "162",
+    "id": "008932"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "239W",
+    "id": "004902"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "335",
+    "id": "005155"
+  },
+  {
+    "subjectCode": "SWREN",
+    "catalogNumber": "424R",
+    "id": "008919"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "101",
+    "id": "003972"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "211",
+    "id": "004890"
+  },
+  {
+    "subjectCode": "PS",
+    "catalogNumber": "622",
+    "id": "013713"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "364",
+    "id": "010197"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "730C",
+    "id": "014604"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "490R",
+    "id": "013100"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "775",
+    "id": "013950"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "698",
+    "id": "010436"
+  },
+  {
+    "subjectCode": "RELC",
+    "catalogNumber": "313W",
+    "id": "008264"
+  },
+  {
+    "subjectCode": "ENBUS",
+    "catalogNumber": "308",
+    "id": "012898"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "207",
+    "id": "013171"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "359",
+    "id": "003748"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "371",
+    "id": "011363"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "392B",
+    "id": "005176"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "204",
+    "id": "011423"
+  },
+  {
+    "subjectCode": "BME",
+    "catalogNumber": "252",
+    "id": "014462"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "446",
+    "id": "012391"
+  },
+  {
+    "subjectCode": "MTHEL",
+    "catalogNumber": "398",
+    "id": "010170"
+  },
+  {
+    "subjectCode": "WKRPT",
+    "catalogNumber": "100",
+    "id": "009046"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "596",
+    "id": "004261"
+  },
+  {
+    "subjectCode": "PSCI",
+    "catalogNumber": "390",
+    "id": "007806"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "490A",
+    "id": "006045"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "381",
+    "id": "006014"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "431",
+    "id": "008881"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "307",
+    "id": "014523"
+  },
+  {
+    "subjectCode": "CM",
+    "catalogNumber": "764",
+    "id": "003092"
+  },
+  {
+    "subjectCode": "SCI",
+    "catalogNumber": "266",
+    "id": "016322"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "719",
+    "id": "003049"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "120",
+    "id": "011452"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "251",
+    "id": "005120"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "207J",
+    "id": "015311"
+  },
+  {
+    "subjectCode": "CLAS",
+    "catalogNumber": "104",
+    "id": "012910"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "798",
+    "id": "009479"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "450",
+    "id": "008216"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "241",
+    "id": "010334"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "362",
+    "id": "013745"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "398",
+    "id": "007217"
+  },
+  {
+    "subjectCode": "PS",
+    "catalogNumber": "629",
+    "id": "016297"
+  },
+  {
+    "subjectCode": "PSCI",
+    "catalogNumber": "391",
+    "id": "007807"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "217",
+    "id": "006982"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "317",
+    "id": "007037"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "499A",
+    "id": "008744"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "299",
+    "id": "009220"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "100",
+    "id": "006543"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "729C",
+    "id": "014588"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "732C",
+    "id": "014607"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "499",
+    "id": "010040"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "106",
+    "id": "006869"
+  },
+  {
+    "subjectCode": "ACINTY",
+    "catalogNumber": "640",
+    "id": "014660"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "330",
+    "id": "007659"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "342",
+    "id": "013644"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "622",
+    "id": "013284"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "121W",
+    "id": "003779"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "221",
+    "id": "004054"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "455",
+    "id": "004802"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "318",
+    "id": "011938"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "351",
+    "id": "007669"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "433W",
+    "id": "003818"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "449",
+    "id": "013910"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "320",
+    "id": "011454"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "493",
+    "id": "003581"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "610",
+    "id": "000492"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "248",
+    "id": "003536"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "660E",
+    "id": "015962"
+  },
+  {
+    "subjectCode": "ENVE",
+    "catalogNumber": "375",
+    "id": "005248"
+  },
+  {
+    "subjectCode": "JAPAN",
+    "catalogNumber": "102R",
+    "id": "006536"
+  },
+  {
+    "subjectCode": "SE",
+    "catalogNumber": "463",
+    "id": "010034"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "372",
+    "id": "011724"
+  },
+  {
+    "subjectCode": "ERS",
+    "catalogNumber": "403A",
+    "id": "005401"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "490",
+    "id": "004433"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "354",
+    "id": "003694"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "531",
+    "id": "013764"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "300",
+    "id": "015336"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "442W",
+    "id": "003821"
+  },
+  {
+    "subjectCode": "UU",
+    "catalogNumber": "150W",
+    "id": "015582"
+  },
+  {
+    "subjectCode": "UN",
+    "catalogNumber": "808",
+    "id": "016943"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "14",
+    "id": "016933"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "612",
+    "id": "000770"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "304",
+    "id": "014240"
+  },
+  {
+    "subjectCode": "UN",
+    "catalogNumber": "806",
+    "id": "016941"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "400R",
+    "id": "013331"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "252W",
+    "id": "003798"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "609",
+    "id": "002898"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "253",
+    "id": "012743"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "405",
+    "id": "011560"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "390",
+    "id": "016859"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "399R",
+    "id": "008007"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "274",
+    "id": "003258"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "121",
+    "id": "007271"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "764",
+    "id": "013944"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "772",
+    "id": "013947"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "481",
+    "id": "006745"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "306",
+    "id": "015188"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "461",
+    "id": "015070"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "340",
+    "id": "015296"
+  },
+  {
+    "subjectCode": "NANO",
+    "catalogNumber": "603",
+    "id": "016327"
+  },
+  {
+    "subjectCode": "BET",
+    "catalogNumber": "360",
+    "id": "016378"
+  },
+  {
+    "subjectCode": "AMATH",
+    "catalogNumber": "353",
+    "id": "003330"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "380",
+    "id": "004779"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "491",
+    "id": "015553"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "218",
+    "id": "006898"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "641",
+    "id": "015644"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "200B",
+    "id": "012369"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "357W",
+    "id": "003799"
+  },
+  {
+    "subjectCode": "TS",
+    "catalogNumber": "733",
+    "id": "016122"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "362W",
+    "id": "003800"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "457B",
+    "id": "013442"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "245",
+    "id": "006920"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "340",
+    "id": "004408"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "360",
+    "id": "004398"
+  },
+  {
+    "subjectCode": "SFM",
+    "catalogNumber": "301",
+    "id": "016303"
+  },
+  {
+    "subjectCode": "WIL",
+    "catalogNumber": "611",
+    "id": "016770"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "303",
+    "id": "015338"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "275",
+    "id": "007025"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "405A",
+    "id": "016673"
+  },
+  {
+    "subjectCode": "UNDC",
+    "catalogNumber": "202W",
+    "id": "017179"
+  },
+  {
+    "subjectCode": "MEDVL",
+    "catalogNumber": "492",
+    "id": "016593"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "423",
+    "id": "014855"
+  },
+  {
+    "subjectCode": "ANTH",
+    "catalogNumber": "499B",
+    "id": "003490"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "272W",
+    "id": "015652"
+  },
+  {
+    "subjectCode": "CC",
+    "catalogNumber": "205W",
+    "id": "016775"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "295W",
+    "id": "011310"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "427",
+    "id": "016156"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "432A",
+    "id": "006445"
+  },
+  {
+    "subjectCode": "ACC",
+    "catalogNumber": "610",
+    "id": "000003"
+  },
+  {
+    "subjectCode": "ACC",
+    "catalogNumber": "683",
+    "id": "012014"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "381",
+    "id": "008973"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "625",
+    "id": "014175"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "626",
+    "id": "014176"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "486",
+    "id": "004816"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "566",
+    "id": "006772"
+  },
+  {
+    "subjectCode": "FCIT",
+    "catalogNumber": "620",
+    "id": "016631"
+  },
+  {
+    "subjectCode": "MNS",
+    "catalogNumber": "321",
+    "id": "013988"
+  },
+  {
+    "subjectCode": "BE",
+    "catalogNumber": "601",
+    "id": "013227"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "490A",
+    "id": "003762"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "327",
+    "id": "004786"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "456",
+    "id": "010167"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "445",
+    "id": "004413"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "487W",
+    "id": "003850"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "416",
+    "id": "013996"
+  },
+  {
+    "subjectCode": "WKRPT",
+    "catalogNumber": "400",
+    "id": "009049"
+  },
+  {
+    "subjectCode": "BME",
+    "catalogNumber": "294",
+    "id": "015453"
+  },
+  {
+    "subjectCode": "STV",
+    "catalogNumber": "100",
+    "id": "008896"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "770",
+    "id": "003214"
+  },
+  {
+    "subjectCode": "BET",
+    "catalogNumber": "100",
+    "id": "014844"
+  },
+  {
+    "subjectCode": "ERS",
+    "catalogNumber": "403B",
+    "id": "005402"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "387W",
+    "id": "003803"
+  },
+  {
+    "subjectCode": "SFM",
+    "catalogNumber": "309",
+    "id": "016304"
+  },
+  {
+    "subjectCode": "GC",
+    "catalogNumber": "280SW",
+    "id": "016774"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "140",
+    "id": "012688"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "460B",
+    "id": "010365"
+  },
+  {
+    "subjectCode": "CLAS",
+    "catalogNumber": "390",
+    "id": "004301"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "784",
+    "id": "010603"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "390W",
+    "id": "017158"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "6608PD",
+    "id": "012057"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "244",
+    "id": "015780"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "602",
+    "id": "000488"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "636",
+    "id": "014804"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "192L",
+    "id": "012858"
+  },
+  {
+    "subjectCode": "ARBUS",
+    "catalogNumber": "301",
+    "id": "012769"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "435",
+    "id": "006736"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "397",
+    "id": "010022"
+  },
+  {
+    "subjectCode": "ERS",
+    "catalogNumber": "674",
+    "id": "012340"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "695",
+    "id": "014777"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "454",
+    "id": "003913"
+  },
+  {
+    "subjectCode": "MATBUS",
+    "catalogNumber": "471",
+    "id": "013865"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "123",
+    "id": "004823"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "473",
+    "id": "010400"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "338",
+    "id": "004390"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "235",
+    "id": "016706"
+  },
+  {
+    "subjectCode": "ANTH",
+    "catalogNumber": "389",
+    "id": "015581"
+  },
+  {
+    "subjectCode": "TS",
+    "catalogNumber": "691",
+    "id": "012788"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "330",
+    "id": "008872"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "413W",
+    "id": "011715"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "633",
+    "id": "013401"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "292",
+    "id": "005122"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "490",
+    "id": "007655"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "102",
+    "id": "005824"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "181",
+    "id": "015798"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "234",
+    "id": "007407"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "718M",
+    "id": "016800"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "270",
+    "id": "012741"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "374",
+    "id": "014904"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "268W",
+    "id": "014252"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "293",
+    "id": "003533"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "151",
+    "id": "005547"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "152",
+    "id": "005548"
+  },
+  {
+    "subjectCode": "DAC",
+    "catalogNumber": "204",
+    "id": "015490"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "322",
+    "id": "011702"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "695",
+    "id": "010615"
+  },
+  {
+    "subjectCode": "GEOE",
+    "catalogNumber": "398",
+    "id": "009266"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "330",
+    "id": "003957"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "620",
+    "id": "014173"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "661",
+    "id": "013386"
+  },
+  {
+    "subjectCode": "COMMST",
+    "catalogNumber": "100",
+    "id": "004666"
+  },
+  {
+    "subjectCode": "CLAS",
+    "catalogNumber": "202",
+    "id": "004267"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "696",
+    "id": "010435"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "206",
+    "id": "015179"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "495B",
+    "id": "005224"
+  },
+  {
+    "subjectCode": "ENVS",
+    "catalogNumber": "476A",
+    "id": "016728"
+  },
+  {
+    "subjectCode": "GS",
+    "catalogNumber": "902",
+    "id": "010330"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "240",
+    "id": "004377"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "267",
+    "id": "015985"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "100B",
+    "id": "013359"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "281",
+    "id": "016349"
+  },
+  {
+    "subjectCode": "ITALST",
+    "catalogNumber": "100",
+    "id": "011972"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "401",
+    "id": "012383"
+  },
+  {
+    "subjectCode": "WKRPT",
+    "catalogNumber": "200",
+    "id": "009047"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "462",
+    "id": "013445"
+  },
+  {
+    "subjectCode": "SWREN",
+    "catalogNumber": "471R",
+    "id": "012672"
+  },
+  {
+    "subjectCode": "SWREN",
+    "catalogNumber": "442R",
+    "id": "008923"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "10",
+    "id": "014721"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "470W",
+    "id": "012929"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "298",
+    "id": "015293"
+  },
+  {
+    "subjectCode": "ENVS",
+    "catalogNumber": "200",
+    "id": "005263"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "265L",
+    "id": "004070"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "750",
+    "id": "000304"
+  },
+  {
+    "subjectCode": "ERS",
+    "catalogNumber": "283",
+    "id": "012892"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "310",
+    "id": "012606"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "717M",
+    "id": "016799"
+  },
+  {
+    "subjectCode": "GESC",
+    "catalogNumber": "151W",
+    "id": "016640"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "780",
+    "id": "013951"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "299",
+    "id": "012005"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "472",
+    "id": "006640"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "680",
+    "id": "001769"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "728",
+    "id": "014585"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "390W",
+    "id": "004951"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "499C",
+    "id": "008107"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "417",
+    "id": "016068"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "395",
+    "id": "013485"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "399",
+    "id": "007218"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "220",
+    "id": "006712"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "303",
+    "id": "006718"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "370W",
+    "id": "011101"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "495A",
+    "id": "005223"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "301",
+    "id": "009236"
+  },
+  {
+    "subjectCode": "INTEG",
+    "catalogNumber": "499",
+    "id": "016110"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "671",
+    "id": "015080"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "445",
+    "id": "013439"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "237",
+    "id": "006914"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "301",
+    "id": "009214"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "417",
+    "id": "013728"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "685",
+    "id": "010646"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "699B",
+    "id": "016735"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "225",
+    "id": "012239"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "543",
+    "id": "015570"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "608",
+    "id": "015416"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "351",
+    "id": "016661"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "252",
+    "id": "016662"
+  },
+  {
+    "subjectCode": "ARTS",
+    "catalogNumber": "160",
+    "id": "016875"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "199",
+    "id": "013772"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "1",
+    "id": "012559"
+  },
+  {
+    "subjectCode": "UNDC",
+    "catalogNumber": "203W",
+    "id": "016555"
+  },
+  {
+    "subjectCode": "ERS",
+    "catalogNumber": "361",
+    "id": "013956"
+  },
+  {
+    "subjectCode": "SUSM",
+    "catalogNumber": "630",
+    "id": "014568"
+  },
+  {
+    "subjectCode": "UNDC",
+    "catalogNumber": "103W",
+    "id": "016550"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "339",
+    "id": "007968"
+  },
+  {
+    "subjectCode": "JS",
+    "catalogNumber": "236",
+    "id": "008301"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "280",
+    "id": "008645"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "698",
+    "id": "017165"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "353W",
+    "id": "014881"
+  },
+  {
+    "subjectCode": "ENVS",
+    "catalogNumber": "110W",
+    "id": "016411"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "431",
+    "id": "006586"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "182",
+    "id": "016148"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "428",
+    "id": "013997"
+  },
+  {
+    "subjectCode": "SWK",
+    "catalogNumber": "609R",
+    "id": "014190"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "491",
+    "id": "004259"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "638",
+    "id": "012543"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "792",
+    "id": "014736"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "741C",
+    "id": "014591"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "699",
+    "id": "002190"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "639",
+    "id": "013291"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "341",
+    "id": "011431"
+  },
+  {
+    "subjectCode": "CC",
+    "catalogNumber": "100W",
+    "id": "015725"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "351",
+    "id": "003896"
+  },
+  {
+    "subjectCode": "COMM",
+    "catalogNumber": "101",
+    "id": "013541"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "229",
+    "id": "012476"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "101",
+    "id": "014367"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "540",
+    "id": "015004"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "432",
+    "id": "015723"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "688",
+    "id": "000627"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "436",
+    "id": "006755"
+  },
+  {
+    "subjectCode": "EASIA",
+    "catalogNumber": "100R",
+    "id": "004871"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "475",
+    "id": "011444"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "273",
+    "id": "003669"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "398",
+    "id": "015974"
+  },
+  {
+    "subjectCode": "GEMCC",
+    "catalogNumber": "644",
+    "id": "015860"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "680",
+    "id": "015521"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "494B",
+    "id": "009910"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "449W",
+    "id": "014505"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "222",
+    "id": "013124"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "440",
+    "id": "014642"
+  },
+  {
+    "subjectCode": "ANTH",
+    "catalogNumber": "241",
+    "id": "015375"
+  },
+  {
+    "subjectCode": "PSCI",
+    "catalogNumber": "470",
+    "id": "016567"
+  },
+  {
+    "subjectCode": "SCI",
+    "catalogNumber": "100W",
+    "id": "015715"
+  },
+  {
+    "subjectCode": "ERS",
+    "catalogNumber": "675",
+    "id": "010430"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "770",
+    "id": "002006"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "100B",
+    "id": "011455"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "300A",
+    "id": "009307"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "375",
+    "id": "013187"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "452",
+    "id": "016474"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "433",
+    "id": "003269"
+  },
+  {
+    "subjectCode": "MGMT",
+    "catalogNumber": "220",
+    "id": "004894"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "402",
+    "id": "011900"
+  },
+  {
+    "subjectCode": "GSJ",
+    "catalogNumber": "260",
+    "id": "013200"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "789",
+    "id": "003068"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "320L",
+    "id": "012874"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "491",
+    "id": "012958"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "499B",
+    "id": "008745"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "397",
+    "id": "011867"
+  },
+  {
+    "subjectCode": "CI",
+    "catalogNumber": "100",
+    "id": "015676"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "760",
+    "id": "010569"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "257",
+    "id": "007928"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "777",
+    "id": "013589"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "108",
+    "id": "015291"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "437B",
+    "id": "007466"
+  },
+  {
+    "subjectCode": "MATBUS",
+    "catalogNumber": "371",
+    "id": "016064"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "493",
+    "id": "010059"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "373",
+    "id": "010000"
+  },
+  {
+    "subjectCode": "ITAL",
+    "catalogNumber": "102",
+    "id": "006519"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "660B",
+    "id": "015959"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "473W",
+    "id": "003842"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "432",
+    "id": "016487"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "241",
+    "id": "010084"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "381W",
+    "id": "003847"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "490R",
+    "id": "013103"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "687",
+    "id": "016950"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "371",
+    "id": "011772"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "671",
+    "id": "011371"
+  },
+  {
+    "subjectCode": "SCI",
+    "catalogNumber": "238",
+    "id": "008514"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "350",
+    "id": "007562"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "360A",
+    "id": "007446"
+  },
+  {
+    "subjectCode": "COMM",
+    "catalogNumber": "433",
+    "id": "015389"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "288W",
+    "id": "003804"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "450",
+    "id": "014643"
+  },
+  {
+    "subjectCode": "BLKST",
+    "catalogNumber": "101",
+    "id": "016357"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "502",
+    "id": "005817"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "653",
+    "id": "017014"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "230",
+    "id": "011493"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "408",
+    "id": "015198"
+  },
+  {
+    "subjectCode": "MGMT",
+    "catalogNumber": "244",
+    "id": "016285"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "351",
+    "id": "008964"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "627",
+    "id": "015224"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "380",
+    "id": "007066"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "391",
+    "id": "013484"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "471B",
+    "id": "008221"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "102",
+    "id": "004877"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "315",
+    "id": "005789"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "280",
+    "id": "004222"
+  },
+  {
+    "subjectCode": "SWK",
+    "catalogNumber": "653R",
+    "id": "015169"
+  },
+  {
+    "subjectCode": "HEALTH",
+    "catalogNumber": "395",
+    "id": "016256"
+  },
+  {
+    "subjectCode": "TN",
+    "catalogNumber": "700",
+    "id": "013355"
+  },
+  {
+    "subjectCode": "TAX",
+    "catalogNumber": "625",
+    "id": "010292"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "762",
+    "id": "013942"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "229W",
+    "id": "016548"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "365",
+    "id": "005168"
+  },
+  {
+    "subjectCode": "FCIT",
+    "catalogNumber": "604",
+    "id": "016635"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "127",
+    "id": "006871"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "102",
+    "id": "003973"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "572",
+    "id": "016288"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "466",
+    "id": "004426"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "241",
+    "id": "004378"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "490",
+    "id": "004869"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "710",
+    "id": "016959"
+  },
+  {
+    "subjectCode": "BET",
+    "catalogNumber": "300",
+    "id": "014055"
+  },
+  {
+    "subjectCode": "UN",
+    "catalogNumber": "901",
+    "id": "016944"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "270",
+    "id": "015557"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "115",
+    "id": "006862"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "115",
+    "id": "012765"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "141",
+    "id": "016911"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "520",
+    "id": "015003"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "681",
+    "id": "000224"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "499A",
+    "id": "003772"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "123",
+    "id": "006704"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "486",
+    "id": "011862"
+  },
+  {
+    "subjectCode": "GEOE",
+    "catalogNumber": "153",
+    "id": "011496"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "271",
+    "id": "007192"
+  },
+  {
+    "subjectCode": "ACC",
+    "catalogNumber": "684",
+    "id": "013327"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "223",
+    "id": "016914"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "363",
+    "id": "010159"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "116",
+    "id": "006951"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "327",
+    "id": "007040"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "390",
+    "id": "007215"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "623",
+    "id": "015362"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "329",
+    "id": "009925"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "763",
+    "id": "013943"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "559",
+    "id": "006766"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "390",
+    "id": "015167"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "318",
+    "id": "004769"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "616A",
+    "id": "015241"
+  },
+  {
+    "subjectCode": "GS",
+    "catalogNumber": "903",
+    "id": "009117"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "635",
+    "id": "013403"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "97",
+    "id": "010113"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "245",
+    "id": "011405"
+  },
+  {
+    "subjectCode": "ITAL",
+    "catalogNumber": "101",
+    "id": "006518"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "314",
+    "id": "003960"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "353W",
+    "id": "011730"
+  },
+  {
+    "subjectCode": "BME",
+    "catalogNumber": "284",
+    "id": "014435"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "331",
+    "id": "006822"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "120",
+    "id": "016738"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "900",
+    "id": "016569"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "443",
+    "id": "008885"
+  },
+  {
+    "subjectCode": "SOCWK",
+    "catalogNumber": "398R",
+    "id": "008774"
+  },
+  {
+    "subjectCode": "SE",
+    "catalogNumber": "490",
+    "id": "012941"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "205",
+    "id": "014522"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "202",
+    "id": "009235"
+  },
+  {
+    "subjectCode": "EECG",
+    "catalogNumber": "601R",
+    "id": "012351"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "19",
+    "id": "016040"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "720",
+    "id": "016960"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "223",
+    "id": "008957"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "650",
+    "id": "013667"
+  },
+  {
+    "subjectCode": "OPTOM",
+    "catalogNumber": "478",
+    "id": "007136"
+  },
+  {
+    "subjectCode": "GEOE",
+    "catalogNumber": "123",
+    "id": "015969"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "463W",
+    "id": "003834"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "123",
+    "id": "004040"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "501",
+    "id": "005816"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "659",
+    "id": "017015"
+  },
+  {
+    "subjectCode": "COMMST",
+    "catalogNumber": "432",
+    "id": "010350"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "260W",
+    "id": "011356"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "242",
+    "id": "011937"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "117",
+    "id": "006952"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "621",
+    "id": "014174"
+  },
+  {
+    "subjectCode": "SWK",
+    "catalogNumber": "654R",
+    "id": "016294"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "740C",
+    "id": "014631"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "790",
+    "id": "015050"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "739C",
+    "id": "014628"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "324",
+    "id": "010346"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "247W",
+    "id": "003792"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "690",
+    "id": "013834"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "762",
+    "id": "016250"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "233L",
+    "id": "015418"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "225",
+    "id": "009510"
+  },
+  {
+    "subjectCode": "RCS",
+    "catalogNumber": "498",
+    "id": "012735"
+  },
+  {
+    "subjectCode": "BET",
+    "catalogNumber": "320",
+    "id": "014678"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "485W",
+    "id": "011720"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "398W",
+    "id": "003807"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "386",
+    "id": "015066"
+  },
+  {
+    "subjectCode": "KOREA",
+    "catalogNumber": "101R",
+    "id": "006666"
+  },
+  {
+    "subjectCode": "SOCWK",
+    "catalogNumber": "300R",
+    "id": "008755"
+  },
+  {
+    "subjectCode": "UN",
+    "catalogNumber": "701",
+    "id": "012163"
+  },
+  {
+    "subjectCode": "SWREN",
+    "catalogNumber": "490R",
+    "id": "016574"
+  },
+  {
+    "subjectCode": "SFM",
+    "catalogNumber": "201",
+    "id": "016302"
+  },
+  {
+    "subjectCode": "ACINTY",
+    "catalogNumber": "630",
+    "id": "014659"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "212",
+    "id": "004048"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "281",
+    "id": "007509"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "788",
+    "id": "014217"
+  },
+  {
+    "subjectCode": "UN",
+    "catalogNumber": "754",
+    "id": "016980"
+  },
+  {
+    "subjectCode": "TS",
+    "catalogNumber": "681",
+    "id": "012824"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "676B",
+    "id": "016836"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "233W",
+    "id": "013228"
+  },
+  {
+    "subjectCode": "BET",
+    "catalogNumber": "700",
+    "id": "013082"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "742",
+    "id": "000551"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "377",
+    "id": "015680"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "273",
+    "id": "014137"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "451",
+    "id": "003275"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "695",
+    "id": "002908"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "201",
+    "id": "007251"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "312",
+    "id": "007943"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "221",
+    "id": "004895"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "241",
+    "id": "012020"
+  },
+  {
+    "subjectCode": "DEVP",
+    "catalogNumber": "611",
+    "id": "014027"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "457A",
+    "id": "013441"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "208B",
+    "id": "005082"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "100",
+    "id": "004360"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "614",
+    "id": "000772"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "452",
+    "id": "004414"
+  },
+  {
+    "subjectCode": "AMATH",
+    "catalogNumber": "250",
+    "id": "003317"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "383",
+    "id": "008949"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "333",
+    "id": "008875"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "232",
+    "id": "016596"
+  },
+  {
+    "subjectCode": "BE",
+    "catalogNumber": "605",
+    "id": "013223"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "652",
+    "id": "000847"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "660",
+    "id": "015742"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "886",
+    "id": "011094"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "245",
+    "id": "016917"
+  },
+  {
+    "subjectCode": "COMM",
+    "catalogNumber": "321",
+    "id": "012745"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "232",
+    "id": "004829"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "241",
+    "id": "003667"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "321",
+    "id": "016218"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "400",
+    "id": "015344"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "244",
+    "id": "016916"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "402",
+    "id": "012195"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "231",
+    "id": "003953"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "432B",
+    "id": "006446"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "210E",
+    "id": "005095"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "811C",
+    "id": "016361"
+  },
+  {
+    "subjectCode": "ARBUS",
+    "catalogNumber": "300",
+    "id": "013722"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "227",
+    "id": "006989"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "322",
+    "id": "011995"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "663",
+    "id": "000799"
+  },
+  {
+    "subjectCode": "GERON",
+    "catalogNumber": "401A",
+    "id": "006160"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "226",
+    "id": "007275"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "205",
+    "id": "004212"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "222",
+    "id": "004215"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "200",
+    "id": "008110"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "414",
+    "id": "004245"
+  },
+  {
+    "subjectCode": "INNOV",
+    "catalogNumber": "200",
+    "id": "016618"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "429",
+    "id": "014478"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "799",
+    "id": "001201"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "458L",
+    "id": "013108"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "232",
+    "id": "003294"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "644",
+    "id": "013295"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "295",
+    "id": "014791"
+  },
+  {
+    "subjectCode": "MNS",
+    "catalogNumber": "201L",
+    "id": "014028"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "660C",
+    "id": "015960"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "400W",
+    "id": "013750"
+  },
+  {
+    "subjectCode": "WKRPT",
+    "catalogNumber": "300",
+    "id": "009048"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "121",
+    "id": "016910"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "650",
+    "id": "016626"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "641",
+    "id": "000341"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "681",
+    "id": "001313"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "247",
+    "id": "013805"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "13",
+    "id": "015781"
+  },
+  {
+    "subjectCode": "OPTOM",
+    "catalogNumber": "477",
+    "id": "007152"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "360B",
+    "id": "007447"
+  },
+  {
+    "subjectCode": "GLST",
+    "catalogNumber": "388W",
+    "id": "016776"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "675",
+    "id": "009445"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "450",
+    "id": "015347"
+  },
+  {
+    "subjectCode": "ENBUS",
+    "catalogNumber": "690B",
+    "id": "014600"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "691",
+    "id": "000912"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "395W",
+    "id": "016764"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "111",
+    "id": "006948"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "142",
+    "id": "016912"
+  },
+  {
+    "subjectCode": "EDMI",
+    "catalogNumber": "203W",
+    "id": "015842"
+  },
+  {
+    "subjectCode": "UU",
+    "catalogNumber": "100W",
+    "id": "017168"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "495TW",
+    "id": "016978"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "470",
+    "id": "015168"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "192",
+    "id": "008938"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "451W",
+    "id": "003825"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "228",
+    "id": "008610"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "741",
+    "id": "001743"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "773",
+    "id": "013948"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "415",
+    "id": "005812"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "620",
+    "id": "010537"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "428",
+    "id": "014475"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "321",
+    "id": "006721"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "824",
+    "id": "015052"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "738C",
+    "id": "014625"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "601",
+    "id": "014939"
+  },
+  {
+    "subjectCode": "GEOE",
+    "catalogNumber": "353",
+    "id": "004233"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "431",
+    "id": "016161"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "120",
+    "id": "004036"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "437A",
+    "id": "007465"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "118",
+    "id": "006867"
+  },
+  {
+    "subjectCode": "SCI",
+    "catalogNumber": "211",
+    "id": "016707"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "305",
+    "id": "013265"
+  },
+  {
+    "subjectCode": "RCS",
+    "catalogNumber": "231",
+    "id": "016889"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "609",
+    "id": "013147"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "938",
+    "id": "003122"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "263",
+    "id": "012372"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "459",
+    "id": "016620"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "630",
+    "id": "016812"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "466W",
+    "id": "003836"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "720",
+    "id": "003173"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "495R",
+    "id": "011389"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "331R",
+    "id": "013894"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "490",
+    "id": "010227"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "432W",
+    "id": "003817"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "450",
+    "id": "007674"
+  },
+  {
+    "subjectCode": "UNDC",
+    "catalogNumber": "100W",
+    "id": "016551"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "199",
+    "id": "015971"
+  },
+  {
+    "subjectCode": "ERS",
+    "catalogNumber": "215",
+    "id": "005311"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "290",
+    "id": "012484"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "320",
+    "id": "015485"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "421W",
+    "id": "012855"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "429W",
+    "id": "012023"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "403",
+    "id": "013627"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "606",
+    "id": "001261"
+  },
+  {
+    "subjectCode": "GA",
+    "catalogNumber": "200",
+    "id": "016882"
+  },
+  {
+    "subjectCode": "RELC",
+    "catalogNumber": "104W",
+    "id": "008238"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "306A",
+    "id": "005126"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "243",
+    "id": "013496"
+  },
+  {
+    "subjectCode": "DAC",
+    "catalogNumber": "209",
+    "id": "015845"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "255",
+    "id": "015182"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "720",
+    "id": "010539"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "226",
+    "id": "011934"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "426",
+    "id": "015917"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "602B",
+    "id": "012524"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "653",
+    "id": "015074"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "483",
+    "id": "011171"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "161",
+    "id": "011991"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "688",
+    "id": "016645"
+  },
+  {
+    "subjectCode": "TAX",
+    "catalogNumber": "629",
+    "id": "012180"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "101A",
+    "id": "011580"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "231W",
+    "id": "003787"
+  },
+  {
+    "subjectCode": "BET",
+    "catalogNumber": "210",
+    "id": "015883"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "231",
+    "id": "003293"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "606",
+    "id": "016536"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "640",
+    "id": "001859"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "646",
+    "id": "000603"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "452",
+    "id": "006827"
+  },
+  {
+    "subjectCode": "SOCWK",
+    "catalogNumber": "220R",
+    "id": "008749"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "131R",
+    "id": "006501"
+  },
+  {
+    "subjectCode": "VCULT",
+    "catalogNumber": "252",
+    "id": "005468"
+  },
+  {
+    "subjectCode": "PDARCH",
+    "catalogNumber": "1",
+    "id": "014333"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "392B",
+    "id": "004117"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "254",
+    "id": "004064"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "230",
+    "id": "004374"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "684",
+    "id": "012546"
+  },
+  {
+    "subjectCode": "ENBUS",
+    "catalogNumber": "211",
+    "id": "012901"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "125",
+    "id": "012460"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "430",
+    "id": "014641"
+  },
+  {
+    "subjectCode": "ANTH",
+    "catalogNumber": "371",
+    "id": "012624"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "276",
+    "id": "003529"
+  },
+  {
+    "subjectCode": "COMMST",
+    "catalogNumber": "203",
+    "id": "016391"
+  },
+  {
+    "subjectCode": "HRM",
+    "catalogNumber": "200",
+    "id": "006474"
+  },
+  {
+    "subjectCode": "CLAS",
+    "catalogNumber": "261",
+    "id": "007248"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "106",
+    "id": "013167"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "326",
+    "id": "015916"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "498",
+    "id": "012278"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "316",
+    "id": "007036"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "226",
+    "id": "006988"
+  },
+  {
+    "subjectCode": "PSCI",
+    "catalogNumber": "231",
+    "id": "007744"
+  },
+  {
+    "subjectCode": "ACC",
+    "catalogNumber": "606",
+    "id": "011674"
+  },
+  {
+    "subjectCode": "HRM",
+    "catalogNumber": "307",
+    "id": "013564"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "210C",
+    "id": "015086"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "485",
+    "id": "007638"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "635",
+    "id": "013287"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "105",
+    "id": "014945"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "225",
+    "id": "011994"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "275W",
+    "id": "003794"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "119",
+    "id": "006868"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "350",
+    "id": "011416"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "237",
+    "id": "004061"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "652",
+    "id": "015609"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "830",
+    "id": "010065"
+  },
+  {
+    "subjectCode": "TS",
+    "catalogNumber": "692",
+    "id": "012828"
+  },
+  {
+    "subjectCode": "STV",
+    "catalogNumber": "400",
+    "id": "008910"
+  },
+  {
+    "subjectCode": "CHINA",
+    "catalogNumber": "101R",
+    "id": "004201"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "327",
+    "id": "003890"
+  },
+  {
+    "subjectCode": "SWREN",
+    "catalogNumber": "431R",
+    "id": "008920"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "150R",
+    "id": "006502"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "479W",
+    "id": "012158"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "675",
+    "id": "014065"
+  },
+  {
+    "subjectCode": "OPTOM",
+    "catalogNumber": "412",
+    "id": "007132"
+  },
+  {
+    "subjectCode": "SUSM",
+    "catalogNumber": "675",
+    "id": "014603"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "240L",
+    "id": "011568"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "337",
+    "id": "013320"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "676E",
+    "id": "016843"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "321W",
+    "id": "015243"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "745",
+    "id": "000384"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "102W",
+    "id": "012164"
+  },
+  {
+    "subjectCode": "COMMST",
+    "catalogNumber": "324",
+    "id": "004691"
+  },
+  {
+    "subjectCode": "INDS",
+    "catalogNumber": "200W",
+    "id": "017069"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "354",
+    "id": "006727"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "432",
+    "id": "003301"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "760",
+    "id": "010546"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "361",
+    "id": "004943"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "251",
+    "id": "008122"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "484",
+    "id": "011172"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "264",
+    "id": "011664"
+  },
+  {
+    "subjectCode": "SWK",
+    "catalogNumber": "680R",
+    "id": "016430"
+  },
+  {
+    "subjectCode": "ENVE",
+    "catalogNumber": "398",
+    "id": "009253"
+  },
+  {
+    "subjectCode": "HIST",
+    "catalogNumber": "691A",
+    "id": "001615"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "203",
+    "id": "015629"
+  },
+  {
+    "subjectCode": "PDPHRM",
+    "catalogNumber": "4",
+    "id": "013415"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "312",
+    "id": "015957"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "231",
+    "id": "008865"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "430W",
+    "id": "003816"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "348",
+    "id": "004417"
+  },
+  {
+    "subjectCode": "BET",
+    "catalogNumber": "350",
+    "id": "015528"
+  },
+  {
+    "subjectCode": "BME",
+    "catalogNumber": "284L",
+    "id": "014436"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "261",
+    "id": "006820"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "436",
+    "id": "012390"
+  },
+  {
+    "subjectCode": "BE",
+    "catalogNumber": "600",
+    "id": "014671"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "192",
+    "id": "015628"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "101",
+    "id": "014526"
+  },
+  {
+    "subjectCode": "HIST",
+    "catalogNumber": "200",
+    "id": "006220"
+  },
+  {
+    "subjectCode": "BME",
+    "catalogNumber": "261",
+    "id": "014441"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "123L",
+    "id": "004041"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "412W",
+    "id": "003810"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "419W",
+    "id": "012022"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "181",
+    "id": "014542"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "225",
+    "id": "015633"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "490W",
+    "id": "014142"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "130",
+    "id": "012464"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "494A",
+    "id": "004194"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "497",
+    "id": "010358"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "375W",
+    "id": "015650"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "460A",
+    "id": "010364"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "335",
+    "id": "016153"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "425W",
+    "id": "003815"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "790R",
+    "id": "016277"
+  },
+  {
+    "subjectCode": "ENVS",
+    "catalogNumber": "201",
+    "id": "005264"
+  },
+  {
+    "subjectCode": "RCS",
+    "catalogNumber": "398",
+    "id": "008417"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "119",
+    "id": "011426"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "200B",
+    "id": "009305"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "192B",
+    "id": "005552"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "140W",
+    "id": "004882"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "230",
+    "id": "011462"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "742C",
+    "id": "014595"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "201",
+    "id": "007191"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "102",
+    "id": "011700"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "733C",
+    "id": "014610"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "503",
+    "id": "005818"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "401",
+    "id": "009238"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "250",
+    "id": "003895"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "661",
+    "id": "015053"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "342",
+    "id": "003893"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "112",
+    "id": "007390"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "403",
+    "id": "014282"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "234",
+    "id": "004375"
+  },
+  {
+    "subjectCode": "TS",
+    "catalogNumber": "679",
+    "id": "012823"
+  },
+  {
+    "subjectCode": "BME",
+    "catalogNumber": "202",
+    "id": "014860"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "434",
+    "id": "012388"
+  },
+  {
+    "subjectCode": "GSJ",
+    "catalogNumber": "472",
+    "id": "015705"
+  },
+  {
+    "subjectCode": "GENE",
+    "catalogNumber": "399",
+    "id": "013774"
+  },
+  {
+    "subjectCode": "SE",
+    "catalogNumber": "202",
+    "id": "011330"
+  },
+  {
+    "subjectCode": "SWREN",
+    "catalogNumber": "470R",
+    "id": "012671"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "7",
+    "id": "012990"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "770",
+    "id": "016962"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "221",
+    "id": "004826"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "112L",
+    "id": "007391"
+  },
+  {
+    "subjectCode": "THPERF",
+    "catalogNumber": "386",
+    "id": "005166"
+  },
+  {
+    "subjectCode": "SCI",
+    "catalogNumber": "397",
+    "id": "010368"
+  },
+  {
+    "subjectCode": "EARTH",
+    "catalogNumber": "671",
+    "id": "000909"
+  },
+  {
+    "subjectCode": "YC",
+    "catalogNumber": "230W",
+    "id": "016549"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "325",
+    "id": "011044"
+  },
+  {
+    "subjectCode": "ENVS",
+    "catalogNumber": "205",
+    "id": "015832"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "493W",
+    "id": "003854"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "286",
+    "id": "015067"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "251",
+    "id": "005580"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "459W",
+    "id": "003831"
+  },
+  {
+    "subjectCode": "SPAN",
+    "catalogNumber": "344",
+    "id": "008839"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "391",
+    "id": "003261"
+  },
+  {
+    "subjectCode": "PACS",
+    "catalogNumber": "490",
+    "id": "015896"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "101",
+    "id": "004874"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "119",
+    "id": "011175"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "113",
+    "id": "015915"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "130",
+    "id": "013957"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "334",
+    "id": "015914"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "726C",
+    "id": "016162"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "444R",
+    "id": "015059"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "499B",
+    "id": "008106"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "226",
+    "id": "013492"
+  },
+  {
+    "subjectCode": "COMMST",
+    "catalogNumber": "223",
+    "id": "004665"
+  },
+  {
+    "subjectCode": "COMMST",
+    "catalogNumber": "225",
+    "id": "004667"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "340",
+    "id": "006724"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "351",
+    "id": "006725"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "290",
+    "id": "015187"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "651",
+    "id": "014234"
+  },
+  {
+    "subjectCode": "GS",
+    "catalogNumber": "901",
+    "id": "009116"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "122",
+    "id": "013651"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "266",
+    "id": "004071"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "649",
+    "id": "014064"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "486",
+    "id": "004435"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "265",
+    "id": "004069"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "498A",
+    "id": "013183"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "276",
+    "id": "011860"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "200B",
+    "id": "011457"
+  },
+  {
+    "subjectCode": "SE",
+    "catalogNumber": "499",
+    "id": "012293"
+  },
+  {
+    "subjectCode": "BME",
+    "catalogNumber": "294L",
+    "id": "015454"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "334",
+    "id": "012662"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "634",
+    "id": "014934"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "499R",
+    "id": "004444"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "720",
+    "id": "010654"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "651",
+    "id": "016627"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "467W",
+    "id": "003837"
+  },
+  {
+    "subjectCode": "UU",
+    "catalogNumber": "201W",
+    "id": "016471"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "634",
+    "id": "013402"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "204",
+    "id": "013239"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "488W",
+    "id": "012031"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "490B",
+    "id": "006046"
+  },
+  {
+    "subjectCode": "BME",
+    "catalogNumber": "213",
+    "id": "014454"
+  },
+  {
+    "subjectCode": "INDEV",
+    "catalogNumber": "476",
+    "id": "014684"
+  },
+  {
+    "subjectCode": "ENBUS",
+    "catalogNumber": "652",
+    "id": "015698"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "242",
+    "id": "013643"
+  },
+  {
+    "subjectCode": "RCS",
+    "catalogNumber": "100",
+    "id": "008280"
+  },
+  {
+    "subjectCode": "QIC",
+    "catalogNumber": "890",
+    "id": "013789"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "380",
+    "id": "003901"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "493BW",
+    "id": "017160"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "223W",
+    "id": "004896"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "343",
+    "id": "013514"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "114",
+    "id": "008928"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "398",
+    "id": "012006"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "400A",
+    "id": "009310"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "256",
+    "id": "007293"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "475",
+    "id": "009509"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "238W",
+    "id": "004901"
+  },
+  {
+    "subjectCode": "ANTH",
+    "catalogNumber": "660",
+    "id": "012737"
+  },
+  {
+    "subjectCode": "ENVE",
+    "catalogNumber": "176",
+    "id": "016867"
+  },
+  {
+    "subjectCode": "ENBUS",
+    "catalogNumber": "304",
+    "id": "016431"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "136",
+    "id": "012041"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "492",
+    "id": "007083"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "201",
+    "id": "004885"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "497",
+    "id": "011348"
+  },
+  {
+    "subjectCode": "TAX",
+    "catalogNumber": "628",
+    "id": "010296"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "752",
+    "id": "013938"
+  },
+  {
+    "subjectCode": "HIST",
+    "catalogNumber": "247",
+    "id": "006291"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "322",
+    "id": "015189"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "699",
+    "id": "013832"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "770",
+    "id": "000856"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "217",
+    "id": "013160"
+  },
+  {
+    "subjectCode": "NANO",
+    "catalogNumber": "601",
+    "id": "016318"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "640",
+    "id": "014212"
+  },
+  {
+    "subjectCode": "MTHEL",
+    "catalogNumber": "206",
+    "id": "006940"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "136L",
+    "id": "016330"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "105",
+    "id": "015322"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "686",
+    "id": "000625"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "660A",
+    "id": "015958"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "623",
+    "id": "015643"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "720",
+    "id": "009482"
+  },
+  {
+    "subjectCode": "STV",
+    "catalogNumber": "202",
+    "id": "008905"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "498",
+    "id": "015976"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "599",
+    "id": "016273"
+  },
+  {
+    "subjectCode": "SPAN",
+    "catalogNumber": "345",
+    "id": "013958"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "283",
+    "id": "011636"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "483",
+    "id": "009950"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "780",
+    "id": "001820"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "248W",
+    "id": "014345"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "249W",
+    "id": "013405"
+  },
+  {
+    "subjectCode": "HIST",
+    "catalogNumber": "232",
+    "id": "011120"
+  },
+  {
+    "subjectCode": "COMMST",
+    "catalogNumber": "491",
+    "id": "011403"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "617",
+    "id": "012533"
+  },
+  {
+    "subjectCode": "SWK",
+    "catalogNumber": "603R",
+    "id": "014194"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "692",
+    "id": "001243"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "250",
+    "id": "006714"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "203",
+    "id": "006708"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "751",
+    "id": "013937"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "822",
+    "id": "012231"
+  },
+  {
+    "subjectCode": "DEVP",
+    "catalogNumber": "617",
+    "id": "015697"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "137",
+    "id": "006880"
+  },
+  {
+    "subjectCode": "ACINTY",
+    "catalogNumber": "650",
+    "id": "014661"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "331",
+    "id": "003295"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "430",
+    "id": "008880"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "252",
+    "id": "015301"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "370",
+    "id": "004400"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "488",
+    "id": "004437"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "239",
+    "id": "006915"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "845",
+    "id": "010064"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "205",
+    "id": "008581"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "253",
+    "id": "015569"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "947",
+    "id": "010558"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "484",
+    "id": "007637"
+  },
+  {
+    "subjectCode": "SOCWK",
+    "catalogNumber": "120R",
+    "id": "008748"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "125",
+    "id": "015325"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "9",
+    "id": "014451"
+  },
+  {
+    "subjectCode": "RCS",
+    "catalogNumber": "121",
+    "id": "010215"
+  },
+  {
+    "subjectCode": "ACINTY",
+    "catalogNumber": "620",
+    "id": "014658"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "452W",
+    "id": "003826"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "283W",
+    "id": "003801"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "480W",
+    "id": "003846"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "358",
+    "id": "007444"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "680",
+    "id": "000210"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "440",
+    "id": "008883"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "422W",
+    "id": "003813"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "228",
+    "id": "005452"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "217W",
+    "id": "011663"
+  },
+  {
+    "subjectCode": "DAC",
+    "catalogNumber": "329",
+    "id": "012415"
+  },
+  {
+    "subjectCode": "HIST",
+    "catalogNumber": "130W",
+    "id": "016981"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "101",
+    "id": "008580"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "221",
+    "id": "005438"
+  },
+  {
+    "subjectCode": "ACINTY",
+    "catalogNumber": "600",
+    "id": "014656"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "464",
+    "id": "008094"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "480",
+    "id": "008098"
+  },
+  {
+    "subjectCode": "ACC",
+    "catalogNumber": "623",
+    "id": "011479"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "472",
+    "id": "009508"
+  },
+  {
+    "subjectCode": "ENVE",
+    "catalogNumber": "330",
+    "id": "005244"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "329",
+    "id": "014474"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "127W",
+    "id": "003785"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "481",
+    "id": "004813"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "332",
+    "id": "003324"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "230",
+    "id": "008864"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "331",
+    "id": "008873"
+  },
+  {
+    "subjectCode": "STAT",
+    "catalogNumber": "332",
+    "id": "008874"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "493",
+    "id": "015545"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "393W",
+    "id": "003805"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "750",
+    "id": "010655"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "363",
+    "id": "003300"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "660D",
+    "id": "015961"
+  },
+  {
+    "subjectCode": "TS",
+    "catalogNumber": "678",
+    "id": "012822"
+  },
+  {
+    "subjectCode": "ACINTY",
+    "catalogNumber": "660",
+    "id": "014662"
+  },
+  {
+    "subjectCode": "JAPAN",
+    "catalogNumber": "101R",
+    "id": "006535"
+  },
+  {
+    "subjectCode": "SOCWK",
+    "catalogNumber": "399R",
+    "id": "008775"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "499B",
+    "id": "006517"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "425R",
+    "id": "013738"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "474W",
+    "id": "003843"
+  },
+  {
+    "subjectCode": "ENVS",
+    "catalogNumber": "395",
+    "id": "005290"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "480",
+    "id": "015515"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "698",
+    "id": "016945"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "380",
+    "id": "007458"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "405B",
+    "id": "016674"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "461",
+    "id": "008065"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "858",
+    "id": "012992"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "620",
+    "id": "015442"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "101B",
+    "id": "011581"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "432",
+    "id": "006601"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "782",
+    "id": "009477"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "124",
+    "id": "013168"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "333",
+    "id": "011936"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "306",
+    "id": "013266"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "467",
+    "id": "016098"
+  },
+  {
+    "subjectCode": "ARTS",
+    "catalogNumber": "367",
+    "id": "010731"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "498",
+    "id": "009223"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "735C",
+    "id": "014616"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "393",
+    "id": "015195"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "128",
+    "id": "006872"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "505",
+    "id": "004242"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "138",
+    "id": "006881"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "240",
+    "id": "011618"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "224",
+    "id": "013172"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "458",
+    "id": "013443"
+  },
+  {
+    "subjectCode": "MTE",
+    "catalogNumber": "300A",
+    "id": "011458"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "246",
+    "id": "004380"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "656",
+    "id": "000609"
+  },
+  {
+    "subjectCode": "ITALST",
+    "catalogNumber": "265",
+    "id": "015541"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "102",
+    "id": "009233"
+  },
+  {
+    "subjectCode": "CDNST",
+    "catalogNumber": "101",
+    "id": "016331"
+  },
+  {
+    "subjectCode": "TS",
+    "catalogNumber": "796",
+    "id": "012937"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "400A",
+    "id": "012381"
+  },
+  {
+    "subjectCode": "BE",
+    "catalogNumber": "606",
+    "id": "013222"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "221",
+    "id": "003290"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "208",
+    "id": "015300"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "414",
+    "id": "004785"
+  },
+  {
+    "subjectCode": "SWREN",
+    "catalogNumber": "441R",
+    "id": "008922"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "415W",
+    "id": "003811"
+  },
+  {
+    "subjectCode": "AVIA",
+    "catalogNumber": "408",
+    "id": "014524"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "471",
+    "id": "011364"
+  },
+  {
+    "subjectCode": "OPTOM",
+    "catalogNumber": "458",
+    "id": "007137"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "209",
+    "id": "013045"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "237L",
+    "id": "004062"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "669",
+    "id": "000804"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "405",
+    "id": "015345"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "702",
+    "id": "012762"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "207",
+    "id": "015435"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "648",
+    "id": "011488"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "755",
+    "id": "000392"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "225",
+    "id": "006870"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "443W",
+    "id": "003822"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "210F",
+    "id": "005096"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "100J",
+    "id": "007231"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "246",
+    "id": "016609"
+  },
+  {
+    "subjectCode": "ARTS",
+    "catalogNumber": "280",
+    "id": "012283"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "250W",
+    "id": "011355"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "311",
+    "id": "008953"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "324",
+    "id": "015913"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "381",
+    "id": "007069"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "343",
+    "id": "011942"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "463",
+    "id": "004806"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "312",
+    "id": "013357"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "101",
+    "id": "011404"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "641",
+    "id": "015606"
+  },
+  {
+    "subjectCode": "TAX",
+    "catalogNumber": "638",
+    "id": "010468"
+  },
+  {
+    "subjectCode": "GEOE",
+    "catalogNumber": "392",
+    "id": "014962"
+  },
+  {
+    "subjectCode": "QIC",
+    "catalogNumber": "863",
+    "id": "016251"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "341",
+    "id": "004392"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "463",
+    "id": "010396"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "349",
+    "id": "011727"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "644",
+    "id": "014497"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "453",
+    "id": "016619"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "780",
+    "id": "001915"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "472W",
+    "id": "003841"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "846",
+    "id": "011086"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "600",
+    "id": "016840"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "631",
+    "id": "013399"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "632",
+    "id": "013400"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "398R",
+    "id": "006514"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "499A",
+    "id": "006516"
+  },
+  {
+    "subjectCode": "SOCWK",
+    "catalogNumber": "321R",
+    "id": "008758"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "499B",
+    "id": "003773"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "640",
+    "id": "000501"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "231",
+    "id": "015400"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "670",
+    "id": "000512"
+  },
+  {
+    "subjectCode": "CO",
+    "catalogNumber": "749",
+    "id": "000298"
+  },
+  {
+    "subjectCode": "GSJ",
+    "catalogNumber": "221",
+    "id": "015376"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "710",
+    "id": "000537"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "462",
+    "id": "012909"
+  },
+  {
+    "subjectCode": "PSCI",
+    "catalogNumber": "252",
+    "id": "007724"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "781",
+    "id": "015518"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "101W",
+    "id": "012327"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "202",
+    "id": "009213"
+  },
+  {
+    "subjectCode": "ACC",
+    "catalogNumber": "690",
+    "id": "000030"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "109",
+    "id": "005054"
+  },
+  {
+    "subjectCode": "SYDE",
+    "catalogNumber": "112",
+    "id": "008926"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "327",
+    "id": "009873"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "810",
+    "id": "010608"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "280",
+    "id": "008128"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "398R",
+    "id": "008006"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "398R",
+    "id": "008701"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "485",
+    "id": "011173"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "291",
+    "id": "011993"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "761",
+    "id": "013941"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "754",
+    "id": "013940"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "200C",
+    "id": "016340"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "229",
+    "id": "010101"
+  },
+  {
+    "subjectCode": "ENGL",
+    "catalogNumber": "794",
+    "id": "010578"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "765",
+    "id": "013945"
+  },
+  {
+    "subjectCode": "FCIT",
+    "catalogNumber": "610",
+    "id": "016633"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "636",
+    "id": "013288"
+  },
+  {
+    "subjectCode": "ARCH",
+    "catalogNumber": "570",
+    "id": "015002"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "336",
+    "id": "007663"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "266L",
+    "id": "004072"
+  },
+  {
+    "subjectCode": "BE",
+    "catalogNumber": "603",
+    "id": "013225"
+  },
+  {
+    "subjectCode": "UN",
+    "catalogNumber": "601",
+    "id": "016935"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "602",
+    "id": "001926"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "652",
+    "id": "000607"
+  },
+  {
+    "subjectCode": "TS",
+    "catalogNumber": "799",
+    "id": "015696"
+  },
+  {
+    "subjectCode": "AMATH",
+    "catalogNumber": "231",
+    "id": "003316"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "452",
+    "id": "004419"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "352",
+    "id": "007672"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "392A",
+    "id": "004116"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "351",
+    "id": "005905"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "663",
+    "id": "016279"
+  },
+  {
+    "subjectCode": "ERS",
+    "catalogNumber": "340",
+    "id": "014098"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "364",
+    "id": "007450"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "794",
+    "id": "000481"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "645",
+    "id": "000602"
+  },
+  {
+    "subjectCode": "HIST",
+    "catalogNumber": "291",
+    "id": "012065"
+  },
+  {
+    "subjectCode": "ENBUS",
+    "catalogNumber": "315",
+    "id": "016432"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "499",
+    "id": "007706"
+  },
+  {
+    "subjectCode": "ENVS",
+    "catalogNumber": "674",
+    "id": "017163"
+  },
+  {
+    "subjectCode": "MEDVL",
+    "catalogNumber": "491",
+    "id": "016185"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "225W",
+    "id": "017176"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "145",
+    "id": "007246"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "354R",
+    "id": "007906"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "682",
+    "id": "009476"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "311",
+    "id": "013744"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "346",
+    "id": "016152"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "273",
+    "id": "003257"
+  },
+  {
+    "subjectCode": "PSCI",
+    "catalogNumber": "400",
+    "id": "016178"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "426",
+    "id": "007076"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "427",
+    "id": "007077"
+  },
+  {
+    "subjectCode": "ARBUS",
+    "catalogNumber": "202",
+    "id": "007266"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "101",
+    "id": "011710"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "482",
+    "id": "011170"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "400",
+    "id": "004238"
+  },
+  {
+    "subjectCode": "THPERF",
+    "catalogNumber": "200",
+    "id": "004660"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "758A",
+    "id": "015409"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "136",
+    "id": "006879"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "492",
+    "id": "004438"
+  },
+  {
+    "subjectCode": "ACTSC",
+    "catalogNumber": "445",
+    "id": "009492"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "251",
+    "id": "004382"
+  },
+  {
+    "subjectCode": "CHEM",
+    "catalogNumber": "233",
+    "id": "004060"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "97W",
+    "id": "014520"
+  },
+  {
+    "subjectCode": "BIOL",
+    "catalogNumber": "490B",
+    "id": "003763"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "211",
+    "id": "006818"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "200",
+    "id": "004372"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "491W",
+    "id": "003852"
+  },
+  {
+    "subjectCode": "BET",
+    "catalogNumber": "340",
+    "id": "014679"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "22",
+    "id": "014339"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "11",
+    "id": "015133"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "347",
+    "id": "014182"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "250R",
+    "id": "006507"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "355R",
+    "id": "013891"
+  },
+  {
+    "subjectCode": "WIL",
+    "catalogNumber": "601",
+    "id": "012566"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "675",
+    "id": "001403"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "279",
+    "id": "015334"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "455W",
+    "id": "011719"
+  },
+  {
+    "subjectCode": "CM",
+    "catalogNumber": "761",
+    "id": "003090"
+  },
+  {
+    "subjectCode": "FINE",
+    "catalogNumber": "404",
+    "id": "013520"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "260A",
+    "id": "016701"
+  },
+  {
+    "subjectCode": "REC",
+    "catalogNumber": "472",
+    "id": "011561"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "763",
+    "id": "011297"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "207W",
+    "id": "004889"
+  },
+  {
+    "subjectCode": "THPERF",
+    "catalogNumber": "367",
+    "id": "016172"
+  },
+  {
+    "subjectCode": "HIST",
+    "catalogNumber": "422",
+    "id": "015131"
+  },
+  {
+    "subjectCode": "LS",
+    "catalogNumber": "283",
+    "id": "003247"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "291",
+    "id": "003253"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "346",
+    "id": "010098"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "216",
+    "id": "006981"
+  },
+  {
+    "subjectCode": "ECON",
+    "catalogNumber": "371",
+    "id": "004946"
+  },
+  {
+    "subjectCode": "SOC",
+    "catalogNumber": "490R",
+    "id": "013101"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "6607PD",
+    "id": "012056"
+  },
+  {
+    "subjectCode": "GER",
+    "catalogNumber": "771",
+    "id": "013946"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "228",
+    "id": "006908"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "111W",
+    "id": "003776"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "431W",
+    "id": "016438"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "354W",
+    "id": "003827"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "270L",
+    "id": "013963"
+  },
+  {
+    "subjectCode": "MATH",
+    "catalogNumber": "135",
+    "id": "006878"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "101",
+    "id": "014560"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "752",
+    "id": "016128"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "397W",
+    "id": "003806"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "423W",
+    "id": "003814"
+  },
+  {
+    "subjectCode": "RCS",
+    "catalogNumber": "266",
+    "id": "015265"
+  },
+  {
+    "subjectCode": "SOCWK",
+    "catalogNumber": "490R",
+    "id": "013102"
+  },
+  {
+    "subjectCode": "PD",
+    "catalogNumber": "20",
+    "id": "013870"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "121",
+    "id": "015324"
+  },
+  {
+    "subjectCode": "SOCWK",
+    "catalogNumber": "301R",
+    "id": "011116"
+  },
+  {
+    "subjectCode": "SDS",
+    "catalogNumber": "220R",
+    "id": "006503"
+  },
+  {
+    "subjectCode": "SRF",
+    "catalogNumber": "101",
+    "id": "008556"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "353",
+    "id": "015342"
+  },
+  {
+    "subjectCode": "AE",
+    "catalogNumber": "491",
+    "id": "015348"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "460W",
+    "id": "015234"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "425",
+    "id": "011703"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "403W",
+    "id": "010989"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "650",
+    "id": "002572"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "398",
+    "id": "011409"
+  },
+  {
+    "subjectCode": "MUSIC",
+    "catalogNumber": "280W",
+    "id": "014321"
+  },
+  {
+    "subjectCode": "FR",
+    "catalogNumber": "192A",
+    "id": "005551"
+  },
+  {
+    "subjectCode": "PSYCH",
+    "catalogNumber": "101",
+    "id": "007865"
+  },
+  {
+    "subjectCode": "ACINTY",
+    "catalogNumber": "610",
+    "id": "014657"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "686",
+    "id": "001790"
+  },
+  {
+    "subjectCode": "HLTH",
+    "catalogNumber": "641",
+    "id": "010253"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "498",
+    "id": "010026"
+  },
+  {
+    "subjectCode": "GERON",
+    "catalogNumber": "401B",
+    "id": "006161"
+  },
+  {
+    "subjectCode": "TAX",
+    "catalogNumber": "627",
+    "id": "010295"
+  },
+  {
+    "subjectCode": "CIVE",
+    "catalogNumber": "413",
+    "id": "004244"
+  },
+  {
+    "subjectCode": "KIN",
+    "catalogNumber": "684",
+    "id": "010542"
+  },
+  {
+    "subjectCode": "GBDA",
+    "catalogNumber": "303",
+    "id": "013263"
+  },
+  {
+    "subjectCode": "AFM",
+    "catalogNumber": "328",
+    "id": "014473"
+  },
+  {
+    "subjectCode": "ME",
+    "catalogNumber": "561",
+    "id": "006767"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "350",
+    "id": "015297"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "621",
+    "id": "013283"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "616B",
+    "id": "016246"
+  },
+  {
+    "subjectCode": "AMATH",
+    "catalogNumber": "351",
+    "id": "003329"
+  },
+  {
+    "subjectCode": "PHIL",
+    "catalogNumber": "216",
+    "id": "007267"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "226L",
+    "id": "014070"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "475",
+    "id": "013188"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "202",
+    "id": "005839"
+  },
+  {
+    "subjectCode": "MSE",
+    "catalogNumber": "442",
+    "id": "006826"
+  },
+  {
+    "subjectCode": "HRTS",
+    "catalogNumber": "101",
+    "id": "015743"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "301W",
+    "id": "016772"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "116",
+    "id": "012766"
+  },
+  {
+    "subjectCode": "NE",
+    "catalogNumber": "332",
+    "id": "011935"
+  },
+  {
+    "subjectCode": "CS",
+    "catalogNumber": "860",
+    "id": "011091"
+  },
+  {
+    "subjectCode": "PMATH",
+    "catalogNumber": "340",
+    "id": "007664"
+  },
+  {
+    "subjectCode": "ENBUS",
+    "catalogNumber": "630",
+    "id": "013548"
+  },
+  {
+    "subjectCode": "GEOG",
+    "catalogNumber": "219",
+    "id": "016260"
+  },
+  {
+    "subjectCode": "PHYS",
+    "catalogNumber": "280",
+    "id": "012773"
+  },
+  {
+    "subjectCode": "PHARM",
+    "catalogNumber": "151",
+    "id": "012483"
+  },
+  {
+    "subjectCode": "ECE",
+    "catalogNumber": "675",
+    "id": "000809"
+  },
+  {
+    "subjectCode": "PLAN",
+    "catalogNumber": "802",
+    "id": "002320"
+  },
+  {
+    "subjectCode": "CHE",
+    "catalogNumber": "765",
+    "id": "012159"
+  },
+  {
+    "subjectCode": "BUS",
+    "catalogNumber": "493AW",
+    "id": "017159"
+  },
+  {
+    "subjectCode": "GRK",
+    "catalogNumber": "332",
+    "id": "012920"
+  }
+]
